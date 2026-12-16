@@ -30,10 +30,10 @@ your own computer: one tool for each part of Chalet, built from what Chalet
 opens to agents, so a new feature reaches your assistant without a new version
 of this server. A Read only connection gets the reading tools alone.
 
-Some things always wait for you. Trashing or archiving work, changing who may
-reach a project, and words your assistant writes for your clients come back as
-a link to a page in Chalet, where you read the question and confirm it
-yourself. Nothing changes until you click.
+Some things always wait for you. Trashing or archiving work, merging two
+companies or people, changing who may reach a project, and words your assistant
+writes for your clients come back as a link to a page in Chalet, where you read
+the question and confirm it yourself. Nothing changes until you click.
 
 ## Your data and your tokens
 
